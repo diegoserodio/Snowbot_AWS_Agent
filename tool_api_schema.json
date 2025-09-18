@@ -1,0 +1,45 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+      "title": "Web Search Tool",
+      "version": "1.0.0",
+      "description": "A tool to search the internet for real-time information, current events, or topics not covered in the knowledge base."
+    },
+    "paths": {
+      "/search": {
+        "get": {
+          "summary": "Performs a web search.",
+          "description": "Use this function to find up-to-date information on any topic, including news, weather, or recent developments.",
+          "operationId": "webSearch",
+          "parameters": [
+            {
+              "name": "query",
+              "in": "query",
+              "description": "The search query or question to look up.",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "Search successful",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "search_result": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }

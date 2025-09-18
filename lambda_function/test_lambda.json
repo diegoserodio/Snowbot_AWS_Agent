@@ -1,0 +1,23 @@
+{
+    "messageVersion": "1.0",
+    "parameters": [
+        {
+        "name": "query",
+        "type": "string",
+        "value": "What are snowflake tables?"
+        }
+    ],
+    "inputText": "What are snowflake tables?",
+    "sessionId": "21112543751845",
+    "agent": {
+        "name": "agent-web-search",
+        "version": "DRAFT",
+        "id": "0ZNKBEEKWT",
+        "alias": "TSTALIASID"
+    },
+    "actionGroup": "web_search",
+    "sessionAttributes": {},
+    "promptSessionAttributes": {},
+    "httpMethod": "GET",
+    "apiPath": "/search"
+}
