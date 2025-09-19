@@ -4,8 +4,8 @@ import uuid
 from invoke_agent import invoke_agent
 
 # --- Configuration ---
-AGENT_ID = "XOXGSJGXEH"    # Your agent's ID
-ALIAS_ID = "PESPBW9AMW"    # The alias ID for your agent
+AGENT_ID = "6GNCVGPQXB"    # Your agent's ID
+ALIAS_ID = "QTQNXDU3L8"    # The alias ID for your agent
 REGION = "us-east-1"       # The AWS region your agent is in
 
 # --- Boto3 Client Initialization ---

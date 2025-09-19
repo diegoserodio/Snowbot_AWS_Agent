@@ -11,7 +11,7 @@ def lambda_handler(event, context):
     print(f"Performing Snowflake Docs search for query: {query}")
 
     params = {
-        "api_key": "76e990e7561b98664d13e1555a722bb266ac76d684562da3c745cb89ca210cd4",
+        "api_key": os.environ.get('API_KEY'),
         "engine": "google",
         "q": f"{query} site:docs.snowflake.com",
         "google_domain": "google.com",
